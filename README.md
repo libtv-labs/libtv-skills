@@ -105,8 +105,14 @@ python3 skills/libtv-skill/scripts/query_session.py <SESSION_ID> --project-id <P
 
 ### 切换项目
 
+当前脚本不能指定已有项目 ID；服务端会返回新的项目 UUID。不要将它当作已有项目的选择器。
+查看帮助或传入不支持的参数不会发起项目操作。
+
 ```bash
-# 切换当前 accessKey 绑定的项目
+# 仅查看帮助（无需 API 授权）
+python3 skills/libtv-skill/scripts/change_project.py --help
+
+# 明确需要更改当前绑定项目时才执行
 python3 skills/libtv-skill/scripts/change_project.py
 ```
 
